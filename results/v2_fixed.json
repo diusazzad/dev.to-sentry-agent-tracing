@@ -1,0 +1,13 @@
+{
+  "mode": "v2_fixed",
+  "model": "gemini-3.5-flash-lite",
+  "conversation_id": "traceguard-v2_fixed-1798440849",
+  "llm_calls": 3,
+  "tool_calls": 4,
+  "failed_tool_calls": 1,
+  "input_tokens": 1871,
+  "output_tokens": 249,
+  "total_tokens": 2120,
+  "latency_ms": 7516,
+  "final_answer_preview": "### Root-Cause Summary\n- **Symptom:** `checkout-api` is returning 502 errors and tripping its circuit breaker due to upstream timeouts communicating with `payments-api`.\n- **Cause:** Recent deploy `v4.12.3` of `payments-api` introduced a breaking configuration regression by reducing the DB connectio"
+}
