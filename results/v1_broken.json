@@ -1,0 +1,13 @@
+{
+  "mode": "v1_broken",
+  "model": "gemini-3.5-flash-lite",
+  "conversation_id": "traceguard-v1_broken-1798440842",
+  "llm_calls": 3,
+  "tool_calls": 4,
+  "failed_tool_calls": 1,
+  "input_tokens": 23153,
+  "output_tokens": 247,
+  "total_tokens": 23400,
+  "latency_ms": 6495,
+  "final_answer_preview": "### Root-Cause Summary\n* **Incident:** INC-4029 (`checkout-api` returning 502 errors, SEV-2, current availability 94.2% with a 18.4x burn rate).\n* **Cause:** A recent deployment of `payments-api` (`v4.12.3` at 06:38 UTC) reduced the database connection pool `max_size` from 40 to 6 during a config re"
+}
